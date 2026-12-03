@@ -1,0 +1,103 @@
+*{
+    margin: 0;
+}
+body {
+    background-color: rgb(187, 214, 224);
+    min-width: 100vh;
+    color: rgb(68, 11, 121)
+}
+
+.navbar-nav .nav-link {
+    color: blue;
+    font-size: 20px;
+    font-weight: bold;
+}
+.navbar-nav .nav-item {
+    padding: 0 40px 0 20px;
+}
+
+h1 {
+    padding-top: 20px;
+}
+
+h2 {
+    padding: 50px 0 20px 0;
+    text-decoration: underline;
+}
+section.hero img {
+    border-radius: 20px;
+}
+
+section.hobbies svg {
+    font-size: 32px;
+    margin: 16px auto;
+}
+
+section.interest svg {
+    font-size: 32px;
+    margin: 16px auto;
+}
+
+section .card {
+    border: 2px solid purple;
+    box-shadow: 6px 6px purple;
+    max-width: 20rem;
+    margin-inline: auto;
+}
+
+.footer {
+  padding: 20px;  
+  background-color: rgb(103, 103, 216);
+  text-align: center;
+
+}
+
+h3 {
+    color: aliceblue;
+    margin-block-end: 1rem;
+}
+
+p{
+    font-size: 20px;
+}
+
+section.career .container {
+        width: 60vw;
+        text-align: center;
+    }
+
+@media screen and (max-width: 600px) {
+    .navbar-nav .nav-link {
+        width: 100vw;
+        padding: 0;
+        margin-right: 300px;
+    }
+
+    section.hero {
+        width: 50%;
+        padding: 30px 5px;
+        margin-bottom: 20px;
+    }
+
+    section.interest {
+        width: 100vw;
+    }
+
+    section.hobbies {
+        width: 100vw;
+    }
+
+    .footer {
+        text-align: initial;
+    }
+
+    section.career .container {
+        margin: 0;
+        text-align: left;
+        width: 90vw;
+    }
+}
+
+@media screen and (min-width: 1000px) {
+    
+}
